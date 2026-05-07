@@ -1,0 +1,6 @@
+backend/.env
+backend/data/
+backend/node_modules/
+backend/.runtime/
+*.log
+Thumbs.db

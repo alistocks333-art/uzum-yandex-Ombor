@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uzum Yandex Ombor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">u</div>
+        <div class="brand-text">Uzum Yandex Ombor</div>
+      </div>
+
+      <div class="boss-box" id="accountCard"></div>
+      <div class="sidebar-tools" id="sidebarTools"></div>
+
+      <nav class="menu" id="menu"></nav>
+
+      <div class="sidebar-head">
+        <span>Do'konlar</span>
+        <button class="ghost-btn" id="addStoreBtn" type="button">+ qo'shish</button>
+      </div>
+      <div class="store-list" id="storeList"></div>
+
+      <div class="sidebar-head" id="managerHead">
+        <span>Menejerlar</span>
+      </div>
+      <div class="manager-list" id="managerList"></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Ta'minlash Nazorati</p>
+          <h1 id="pageTitle">Boss paneli</h1>
+          <p class="muted" id="pageSubtitle">Do'konni tanlang va kerakli bo'limda ishlang.</p>
+        </div>
+        <button class="primary-btn" id="openEntryBtn" type="button">Yangi qo'shish</button>
+      </header>
+
+      <section class="panel" id="statsPanel">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Hisob</p>
+            <h2 id="statsTitle">Umumiy ko'rinish</h2>
+          </div>
+        </div>
+        <div class="stats-grid" id="statsGrid"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow" id="tableKicker">Ro'yxat</p>
+            <h2 id="tableTitle">Jadval</h2>
+          </div>
+          <button class="secondary-btn" id="listBackBtn" type="button">Ortga oylar</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead id="tableHead"></thead>
+            <tbody id="tableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel" id="detailPanel">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Detallar</p>
+            <h2 id="detailTitle">Tanlangan sana ichidagi mahsulotlar</h2>
+          </div>
+          <div class="detail-actions">
+            <button class="secondary-btn" id="editDayBtn" type="button">Tahrirlash</button>
+            <button class="secondary-btn" id="backToListBtn" type="button">Ortga</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead id="detailHead"></thead>
+            <tbody id="detailBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <div class="modal">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow" id="formKicker">Kiritish</p>
+          <h2 id="formTitle">Yangi yozuv</h2>
+        </div>
+        <button class="icon-btn" id="closeModalBtn" type="button">×</button>
+      </div>
+      <p class="muted" id="modalSubtitle">Kerakli ma'lumotlarni kiriting.</p>
+      <form id="dynamicForm" class="form-grid"></form>
+      <div class="form-message" id="formMessage"></div>
+    </div>
+  </div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
